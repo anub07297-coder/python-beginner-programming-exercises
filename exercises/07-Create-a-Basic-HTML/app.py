@@ -7,7 +7,6 @@ f = '</head>'
 g = '<title>'
 h = '<body>'
 
-# ❌ ⬆ DON'T CHANGE THE CODE ABOVE ⬆ ❌
 
 # ✅ ↓ start coding below here ↓ ✅
 

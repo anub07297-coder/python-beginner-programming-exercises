@@ -21,7 +21,7 @@ def test_html_document_exists():
 def test_for_concat():
     path = os.path.dirname(os.path.abspath(__file__))+'/app.py'
     with open(path, 'r') as content_file:
-        content = content_file.read()
+        content = content_file.read()    
         _regex = r"html_document(\s*)=(\s*)e(\s*)\+(\s*)c(\s*)\+(\s*)g(\s*)\+(\s*)a(\s*)\+(\s*)f(\s*)\+(\s*)h(\s*)\+(\s*)d(\s*)\+(\s*)b"
         regex = re.compile(_regex)
         assert bool(regex.search(content)) == True
